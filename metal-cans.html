@@ -5,15 +5,142 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Metal Cans | Recyclables</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/extra-sections.css">
+    <script>
+        const RECYCLE_STEPS = {
+            title: "Recycle By Cleaning & Sorting",
+            intro: "Use the buttons to learn how to prepare your can for recycling.",
+            source: {
+                label: "Michigan EGLE - Rules for recycling metal",
+                url: "https://www.michigan.gov/egle/about/organization/materials-management/recycling/residents/metal-rules"
+            },
+            steps: [
+                {
+                    title: "Check Your Can",
+                    image: "images/metal-cans/dirty.jpeg",
+                    alt: "A person holding an open food can with residue over a sink",
+                    reason: "<b>Aluminum drink cans and steel or tin food cans are commonly accepted.</b> This includes soup, vegetable and pet food cans. Check your local program's list before recycling; acceptance varies.",
+                    recyclable: false,
+                    statusText: "Not Yet Recyclable",
+                    nextLabel: "Check Your Can"
+                },
+                {
+                    title: "Empty & Rinse",
+                    image: "images/metal-cans/rinse.jpeg",
+                    alt: "A person rinsing an open food can under running water in a sink",
+                    reason: "<b>Empty all food and liquid, then give the can a quick rinse.</b> Shake out excess water so it does not spill onto paper or cardboard. Labels can usually stay on.",
+                    recyclable: false,
+                    statusText: "Not Yet Recyclable",
+                    nextLabel: "Empty & Rinse"
+                },
+                {
+                    title: "Handle Lids Safely",
+                    image: "images/metal-cans/clean.jpeg",
+                    alt: "A person holding a clean food can with its lid inside",
+                    reason: "<b>Watch out for sharp edges.</b> Leave a pull tab attached. For cut metal lids, follow your local program's instructions: some ask you to tuck the lid into the can and pinch the opening to hold it in place. Do not crush the whole can.",
+                    recyclable: false,
+                    statusText: "Not Yet Recyclable",
+                    nextLabel: "Handle The Lid"
+                },
+                {
+                    title: "Ready To Recycle",
+                    image: "images/metal-cans/recycle.jpeg",
+                    alt: "A person placing a food can in a recycling bin",
+                    reason: "<b>Place your empty, rinsed can in the appropriate recycling bin if your local program accepts it.</b> Leave the can uncrushed unless your program says otherwise; flattened cans can be harder to sort in single-stream systems.",
+                    recyclable: true,
+                    statusText: "Recyclable!",
+                }
+            ]
+        };
+    </script>
     <script src="js/header.js" defer></script>
+    <script src="js/steps.js" defer></script>
+    <script src="js/on-the-go.js" defer></script>
 </head>
 <body data-page="metal-cans">
-    
     <div id="site-header"></div>
-
     <main>
-        <!--Item content here-->
-    </main>
+        <section id="steps-mount" aria-label="Metal can recycling steps"></section>
+        <section id="on-the-go" class="extra-section" aria-labelledby="on-the-go-title">
+            <div class="extra-heading">
+                <span class="extra-eyebrow">SECTION 2 - QUICK ALTERNATIVE</span>
+                <h2 id="on-the-go-title">When You're On The Go</h2>
+                <p>No sink nearby? A few small steps can keep other recyclables clean.</p>
+            </div>
+            <div class="extra-steps">
+                <article class="extra-step-card">
+                    <span class="extra-number">1</span>
+                    <h3>Empty It</h3>
+                    <p>Finish the drink or food and empty any remaining liquid. Keep the pull tab attached.</p>
+                </article>
+                <article class="extra-step-card">
+                    <span class="extra-number">2</span>
+                    <h3>Rinse When You Can</h3>
+                    <p>Give the can a quick rinse if a sink is available. If food residue remains, hold onto it until you can rinse it.</p>
+                </article>
+                <article class="extra-step-card">
+                    <span class="extra-number">3</span>
+                    <h3>Find The Right Bin</h3>
+                    <p>Look for a bin that accepts cans. If you cannot find one, carry the can home for recycling.</p>
+                </article>
+            </div>
+            <div class="extra-note" role="note"><strong>Keep it clean:</strong> Do not put food or liquid in the recycling bin. Leave cans uncrushed unless local guidance says otherwise.</div>
+            <p class="extra-source">Source: <a href="https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables" target="_blank" rel="noopener noreferrer">US EPA - How Do I Recycle Common Recyclables?</a></p>
+        </section>
 
+        <section id="special-cans" class="extra-section" aria-labelledby="special-cans-title">
+            <div class="extra-heading">
+                <span class="extra-eyebrow">SECTION 3 - CHECK FIRST</span>
+                <h2 id="special-cans-title">Not All Metal Containers Go In The Bin</h2>
+                <p>Food and drink cans are different from containers that may hold hazardous or pressurized products.</p>
+            </div>
+            <div class="extra-steps">
+                <article class="extra-step-card">
+                    <span class="extra-number">1</span>
+                    <h3>Aerosol Cans</h3>
+                    <p>Some programs accept completely empty aerosol cans; others do not. Check locally, and never puncture or crush an aerosol can. For cans with product left, ask your local hazardous waste program.</p>
+                </article>
+                <article class="extra-step-card">
+                    <span class="extra-number">2</span>
+                    <h3>Paint & Chemical Cans</h3>
+                    <p>Do not put containers with leftover paint, pesticides or other hazardous chemicals in curbside recycling. Ask your local household hazardous waste program about safe disposal.</p>
+                </article>
+                <article class="extra-step-card">
+                    <span class="extra-number">3</span>
+                    <h3>Other Metal Items</h3>
+                    <p>Foil, cookware and scrap metal may need different handling. Check your local recycling or scrap metal options rather than assuming they belong with cans.</p>
+                </article>
+            </div>
+            <div class="extra-note" role="note"><strong>Safety first:</strong> Propane cylinders and other pressurized gas cylinders do not belong in the curbside bin. Contact your local waste program for a safe drop-off option.</div>
+            <p class="extra-source">Source: <a href="https://www.epa.gov/hw/household-hazardous-waste-hhw" target="_blank" rel="noopener noreferrer">US EPA - Household Hazardous Waste</a></p>
+        </section>
+
+        <section id="reduce" class="extra-section" aria-labelledby="reduce-title">
+            <div class="extra-heading">
+                <span class="extra-eyebrow">SECTION 4 - REDUCE</span>
+                <h2 id="reduce-title">Use Fewer Single-Use Cans</h2>
+                <p>Reducing packaging means less to sort later.</p>
+            </div>
+            <div class="extra-steps">
+                <article class="extra-step-card"><span class="extra-number">1</span><h3>Choose A Reusable Bottle</h3><p>When practical, refill a washable bottle instead of buying individual canned drinks.</p></article>
+                <article class="extra-step-card"><span class="extra-number">2</span><h3>Plan Your Purchases</h3><p>Choose larger or refillable options when they fit your needs and help you avoid unnecessary packaging and food waste.</p></article>
+            </div>
+            <p class="extra-source">Source: <a href="https://www.epa.gov/recycle/what-you-can-do" target="_blank" rel="noopener noreferrer">US EPA - What You Can Do</a></p>
+        </section>
+
+        <section id="reuse" class="extra-section" aria-labelledby="reuse-title">
+            <div class="extra-heading">
+                <span class="extra-eyebrow">SECTION 5 - REUSE</span>
+                <h2 id="reuse-title">Give A Can A Second Life</h2>
+                <p>A clean, sturdy food can may be useful before it is recycled.</p>
+            </div>
+            <div class="extra-steps">
+                <article class="extra-step-card"><span class="extra-number">1</span><h3>Organize Small Items</h3><p>Use a clean can to hold pencils or other supplies, but only if its rim has no sharp edges.</p></article>
+                <article class="extra-step-card"><span class="extra-number">2</span><h3>Make A Planter</h3><p>Use a clean can as a decorative outer holder for a small potted plant. Keep it away from children if any edges are sharp.</p></article>
+            </div>
+            <div class="extra-note" role="note"><strong>Recycle it when:</strong> it becomes rusty, damaged or no longer useful. Avoid reusing cans that held chemicals.</div>
+            <p class="extra-source">Source: <a href="https://globalardour.co.uk/turning-scrap-into-a-creative-daily-ritual/" target="_blank" rel="noopener noreferrer">Global Ardour Recycling - Turning Scrap into a Creative Daily Ritual</a></p>
+        </section>
+    </main>
 </body>
 </html>

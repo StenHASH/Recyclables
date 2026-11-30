@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img">
+<rect width="400" height="400" rx="30" fill="#eef7ed"/><circle cx="200" cy="186" r="138" fill="#dcedd9"/>
+<g stroke="#526a61" stroke-width="5" stroke-linejoin="round"><path d="M74 126h132v174c0 13-30 23-66 23s-66-10-66-23z" fill="#c9d4d0"/><ellipse cx="140" cy="126" rx="66" ry="21" fill="#e5ede9"/><path d="M74 168h132v96H74z" fill="#73ab70"/><path d="M242 102q3-11 20-11h47q17 0 20 11l10 22v174q0 20-53 20t-53-20V124z" fill="#d9e2df"/><ellipse cx="286" cy="102" rx="26" ry="8" fill="#edf3f0"/><path d="M233 160h106v92H233z" fill="#5b9968"/></g>
+<text x="140" y="222" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-weight="bold" font-size="21">FOOD</text><text x="286" y="214" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-weight="bold" font-size="20">DRINK</text>
+</svg>
